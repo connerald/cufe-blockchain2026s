@@ -1,0 +1,3 @@
+# Project data files
+data/*
+!data/.gitkeep
